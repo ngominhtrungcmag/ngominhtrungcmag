@@ -83,8 +83,8 @@ I'm continually expanding my engineering skills through Blazor, software archite
 <!-- RELEASES:START -->
 | Project | Latest release | Published |
 | :--- | :--- | :--- |
-| MacBook Dev Setup 2026 | [v0.7.0](https://github.com/ngominhtrungcmag/macbook-dev-setup-2026/releases/tag/v0.7.0) | 2026-11-26 |
-| Mac Remote Workspace | [v1.0.1](https://github.com/ngominhtrungcmag/mac-remote-workspace/releases/tag/v1.0.1) | 2026-11-08 |
+| MacBook Dev Setup 2026 | <a href="https://github.com/ngominhtrungcmag/macbook-dev-setup-2026/releases/tag/v0.7.0">v0.7.0</a> | 2026-11-26 |
+| Mac Remote Workspace | <a href="https://github.com/ngominhtrungcmag/mac-remote-workspace/releases/tag/v1.0.1">v1.0.1</a> | 2026-11-08 |
 <!-- RELEASES:END -->
 
 ## Latest blog posts
