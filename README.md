@@ -10,13 +10,11 @@
 
 ## About me
 
-I'm a software engineer based in Vietnam, working with C# and .NET to build healthcare software, web and mobile applications, and third-party integrations.
+I'm a software engineer based in Vietnam, working primarily with **C# and .NET**. My work spans healthcare software, web and mobile applications, and third-party system integrations.
 
-Outside of work, I build developer tools for macOS and explore ways to make engineering workflows simpler, more reliable, and more productive.
+Beyond my day-to-day work, I build open-source macOS utilities and developer tools, with an emphasis on simplifying development workflows and automating repetitive tasks.
 
-- **Engineering:** Web and mobile applications, backend development, APIs, and system integration.
-- **Open source:** macOS utilities, workstation automation, and developer experience.
-- **Learning:** Blazor, software architecture, and AI-assisted software development.
+I'm continually expanding my engineering skills through Blazor, software architecture, and AI-assisted development. My goal is to build practical, maintainable software that solves real-world problems.
 
 ## Featured projects
 
